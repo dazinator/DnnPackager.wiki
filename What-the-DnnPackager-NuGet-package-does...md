@@ -3,7 +3,11 @@ When the DnnPackager NuGet package is installed, it adds the following files to 
 1. manifest.dnn
 2. licence.txt
 3. relasesnotes.txt
-4. DnnPackageBuilderOverrides.props                      
+4. DnnPackageBuilderOverrides.props    
+
+It also add's a custom msbuild `.targets` file to your project, containing the necessary build logic to do the wonderful things that it does.
+
+Lastly, it also extends the package manager console in VS, with additional commands that you can use to help streamline your development workflow.                  
                                                                        
 ## Automated Installation Zips When You Build Your Project..
 
