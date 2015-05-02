@@ -34,3 +34,5 @@ Invalid combinations might be:
 The second way is you can:
 
 - Set the msbuild property named `OctoPackPackageVersion`. i.e /OctoPackPackageVersion=1.0.1 
+
+This will set the NuGet package version number directly.
