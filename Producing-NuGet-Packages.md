@@ -27,3 +27,5 @@ For example valid combinations would be (Manifest + BuildVersionNumber = NuGet P
 Invalid combinations might be:
 
 - `1.0.0` + `1.1.1.a'
+
+2. Set the msbuild property named `OctoPackPackageVersion`. i.e /OctoPackPackageVersion=1.0.1 
