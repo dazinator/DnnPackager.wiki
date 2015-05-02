@@ -24,7 +24,7 @@ The first way is you can:-
 
 For example valid combinations would be (Manifest + BuildVersionNumber = NuGet Package Version Number)
  - `1.0.0` + `12345` = `1.0.0.12345`
- - `2.0.1` + '0001` = `1.0.0.0001`
+ - `2.0.1` + `0001` = `1.0.0.0001`
 
 Invalid combinations might be:
 
