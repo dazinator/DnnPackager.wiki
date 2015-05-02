@@ -36,3 +36,16 @@ The second way is you can:
 - Set the msbuild property named `OctoPackPackageVersion`. i.e /OctoPackPackageVersion=1.0.1 
 
 This will set the NuGet package version number directly.
+
+## Produce a Single NuGet Deployment Package containing all Modules in your Solution.
+
+In order to have a single `NuGet` deployment package produced containing all of your DotNetNuke module zips in your solution, you need to:
+
+1. Ensure `DnnPackager` NuGet package is added to your module's project.
+3. Ensure the msbuild property named `CreateSolutionDeploymentPackage` is set to true. i.e if invoking msbuild.exe you would pass in `p:CreateSolutionDeploymentPackage=true`
+4. Ensure you have updated your modules manifests with sensible values, and not left it empty or with default unreplaced tokens in.
+
+
+
+
+If you have done all of this, but you are not seeing appropriate NuGet packages produced for your modules, then please raise an issue.
