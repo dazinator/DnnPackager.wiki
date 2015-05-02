@@ -16,16 +16,16 @@ If you have done all of this, but you are not seeing appropriate NuGet packages 
 The NuGet deployment package produced will have the same version number as taken from your modules manifest.
 However you can augment this in 2 ways.
 
-1. Set the msbuild property named `BuildVersionNumber`. i.e /p:BuildVersionNumber=12345
+1. Set the msbuild property named `BuildVersionNumber`. i.e `/p:BuildVersionNumber=12345`
 
 ** The version number in your dnn manifest file, with a `.` and then this BuildVersionNumber appended, must equal a valid NuGet package version number.
 
 For example valid combinations would be (Manifest + BuildVersionNumber = NuGet Package Version Number)
- - `1.0.0` + `12345` = 1.0.0.12345
- - `2.0.1' + '0001` = 1.0.0.0001
+ - `1.0.0` + `12345` = `1.0.0.12345`
+ - `2.0.1' + '0001` = `1.0.0.0001`
 
 Invalid combinations might be:
 
-- `1.0.0` + `1.1.1.a'
+- `1.0.0` + `1.1.1.a' = `1.0.0.1.1.1.a`
 
 2. Set the msbuild property named `OctoPackPackageVersion`. i.e /OctoPackPackageVersion=1.0.1 
