@@ -28,13 +28,37 @@ You can deploy your module to a local DotNetNuke website (hosted on your local I
 For example, if your Dnn website is named "Dnn7" in IIS, then you would run: 
 `Install-Module Dnn7`
 
+Note: This will build and install the module for your active build configuration. You can override this by using:
+
+`Install-Module [name of your website] [Build Configuration Name]`
+
+e.g if your current active build configuration was debug, but you wanted to install the release build of your module, you could type:
+`Install-Module Dnn7 Release`
+
+For debugging, you can automatically attach the debugger! Run:
+
+`Install-Module [name of your website] [Build Configuration Name] Attach`
+
+e.g:
+`Install-Module Dnn7 Debug Attach`
+
+That will install your module, and then attach the debugger for you.
+
+Note: To save time in future, you can hit "up" arrow key in Package Console Manager to get the last command you executed to save you having to type if every time. So typically you can just hit "up" and then hit enter key, and you will be debugging your module in no time.
+
 ## The `DnnPackageBuilderOverrides.props` file - Customising Installation package Content.
 A file named "DnnPackageBuilderOverrides.props" was added to your project. 
 This file allows you to override the default packaging logic for your project. For example, you could include additional files in your zip file etc.
 Please take a look at the contents of "DnnPackageBuilderOverrides.props" - it has commented out sections that demonstrate properties that you can override if you want to. It shows how to include additional files, dll's etc etc.
 
 # Advanced Features
+
+## Debug and Release packages
+When doing a Debug build, wouldn't it be handy if the Dnn zip installation package (and manifest file) included pdb's? When doing a release build however, wouldn't it be handy if the zip installation package (and manifest file) didn't have those pdb's included?
+DnnPackager supports this scenario, by allowing you to have multiple manifest files in your project, one per build configuration. If one is found for the current build configuration then it will be used. For example, if you have a manifest.debug.dnn in your project, then when doing debug builds, this manifest will be included in the zip file. This means you can have a seperate manifest.debug.dnn and a manifest.release.dnn, and include things like pdb's in the debug version, but not in the release version of the install package.
+
 ## Solution Level Packaging
+**Warning this feature is being deprecated as of version 1.1 which is currently in pre-release. I may bring it back in a future releases, but it will most likely be implemented differently in that instance.**
 
 Each project in your solution that you add `DnnPackager` too, will have an installation zip file produced when you build the project.
 By default those will appear in the standard output directory for the project - i.e bin\release etc.
@@ -44,6 +68,7 @@ However sometimes it's useful to be able to grab all the installation zip packag
 When MSBuild is invoked, the "InstallPackages" folder is cleared right at the beginning of the build, so that only modules that are built appear in that folder, and not the results from previous builds.
 
 ## Octopack Integration
+**Warning this feature is being deprecated as of version 1.1 which is currently in pre-release. I may bring it back in a future releases, but it will most likely be implemented differently in that instance.**
 
 DnnPackager supports OctoPack: https://github.com/OctopusDeploy/OctoPack
 
@@ -83,10 +108,6 @@ your Dnn Extensions, then you can pass in the build number by setting the follow
 `p:BuildVersionNumber="12345"`
 
 Any resultant module installation zips (and NuGet deployment packages), will then have the version number: Major.Minor.12345 - where Major and Minor are what you have specified in the module's manifest file, and 12345 was the value passed in for the `BuildVersionNumber` msbuild property.
-
-## Debug and Release packages
-When doing a Debug build, wouldn't it be handy if the Dnn zip installation package (and manifest file) included pdb's? When doing a release build however, wouldn't it be handy if the zip installation package (and manifest file) didn't have those pdb's included?
-DnnPackager supports this scenario, by allowing you to have multiple manifest files in your project, one per build configuration. If one is found for the current build configuration then it will be used. For example, if you have a manifest.debug.dnn in your project, then when doing debug builds, this manifest will be included in the zip file. This means you can have a seperate manifest.debug.dnn and a manifest.release.dnn, and include things like pdb's in the debug version, but not in the release version of the install package.
 
 ## I'm just one man..
 I hope this helps you. If you do have any feedback, raise an issue and we'll discuss.
