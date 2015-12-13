@@ -1,4 +1,4 @@
-1. Use NuGet to upfate the DnnPackager to the latest version.
+1. Use NuGet as normal to update the DnnPackager to the latest version.
 2. It may ask you if you want to overwrite some content files such as "manifest.dnn". Click "No" if you have changes to these files you wish to preserve.
 
 Once the update is complete, you can remove the following:
