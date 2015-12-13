@@ -7,8 +7,7 @@ DnnPackager adds a "Solution.nuspec" file to your Solution that looks like this:
 <package xmlns="http://schemas.microsoft.com/packaging/2010/07/nuspec.xsd">
   <metadata>
     <id>DotNetNuke.SolutionPackages.MySuperModule</id>
-    <title>MySuperModule DotNetNuke Solution Packages</title>
-    <!--DT: Don't worry about modifying the version number here, the version number from the DNN manifest file is used during package compilation.-->
+    <title>MySuperModule DotNetNuke Solution Packages</title>    
     <version>0.0.1</version>
     <authors>Darrell Tunnell</authors>
     <owners>Darrell Tunnell</owners>
