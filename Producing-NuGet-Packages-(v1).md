@@ -1,4 +1,4 @@
-**This feature is being deprecated as of version 1.1 - which is currently in pre-release. I will consider re-implementing this in future releases if there is demand.**
+**This documentation is specifically for version 1. For v2 see [here](https://github.com/dazinator/DnnPackager/wiki/Producing-NuGet-Packages-(v2)).**
 
 DnnPackager supports producing one NuGet deployment package per DotNetNuke module / extension project in your solution. It also supports producing a single NuGet deployment package containing all of the DotNetNuke modules / extensions in your solution. 
 
