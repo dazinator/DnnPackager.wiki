@@ -4,7 +4,7 @@
 Once the update is complete, you can remove the following:
 
 1. Uninstall the `MsBuild Community Tasks` NuGet package. DnnPackager no longer needs this so you can remove it from your solution.
-2. Delete (use your own judgement) the ".build" folder from when you uninstall it.
+2. Delete (use your own judgement) the ".build" folder as this is typically mess thats left hanging around by `MsBuild Comminity Tasks` NuGet package that you should no longer need.
 3. In windows explorer, in your Solution Directory - you might see an "InstallPackages" folder. You can delete this. Your install package zip files are now output just to your projects out dir - i.e bin/debug etc.
 4. In your project directories, there may be install zips, or "resources.zip" files that the old DnnPackager left there becuase it wasn't very good at cleaning up after itself. This is fixed in V2 as all packaging now occurs under the "obj" folder. You can safely delete those files in the project dir if they are hanging around.
 
