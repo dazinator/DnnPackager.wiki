@@ -1,3 +1,5 @@
+If you have been using version 1, quite a bit has changed in version 2 in order to keep your solution cleaner. This means after updating to version 2, there are some things that you can get rid of!
+
 1. Use NuGet as normal to update the DnnPackager to the latest version.
 2. It may ask you if you want to overwrite some content files such as "manifest.dnn". Click "No" if you have changes to these files you wish to preserve.
 
