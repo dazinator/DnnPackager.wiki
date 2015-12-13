@@ -1,3 +1,5 @@
+Update: For an introduction to DnnPackager - read [my blog post](http://darrelltunnell.net/blog/2015/12/01/dnnpackager-getting-started/)
+
 When the DnnPackager NuGet package is installed, it adds the following files to your project:
 
 1. manifest.dnn
