@@ -8,7 +8,7 @@ For example you could have the following manifests added to your project so that
 * manifest.dnn5
 * manifest.dnn7
 
-You can also add build config specific files, that will be preferred by default if they are present for the current build configuration. These take the form: `manifest.[config].dnn[DnnMajorVersionNumber]. So given the following manifest files in your project:
+You can also add build config specific versions of the manifest files, that will be preferred if they are present for the active build configuration. These take the form: `manifest.[config].dnn[DnnMajorVersionNumber]. So given the following manifest files in your project:
 
 * manifest.dnn
 * manifest.debug.dnn
