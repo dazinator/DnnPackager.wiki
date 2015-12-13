@@ -1,3 +1,5 @@
+**This feature is being deprecated as of version 1.1 - which is currently in pre-release. I will consider re-implementing this in future releases if there is demand.**
+
 DnnPackager supports producing one NuGet deployment package per DotNetNuke module / extension project in your solution. It also supports producing a single NuGet deployment package containing all of the DotNetNuke modules / extensions in your solution. 
 
 ## Produce NuGet Deployment Package for each Module.
