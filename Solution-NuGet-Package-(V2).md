@@ -1,6 +1,6 @@
 **This is for DnnPackager v2 and onwards. Things were handled slightly differently in v1**
 
-DnnPackager adds a "Solution.Nuspec" file to your Solution that looks like this:
+DnnPackager adds a "Solution.nuspec" file to your Solution that looks like this:
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
