@@ -24,7 +24,7 @@ DnnPackager adds a "Solution.nuspec" file to your Solution that looks like this:
 
 ```
 
-All you need to do is add to the `files` section, the paths to your module installation zips for each module you want to include in the NuGet package.
+All you need to do is modify it appropriately, and add to the `files` section, the paths to your module installation zips for each module you want to include in the NuGet package.
 
 ```
  <files>
