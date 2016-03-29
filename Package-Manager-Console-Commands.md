@@ -1,10 +1,11 @@
 You can use the following commands in the package manager console window in VS for any project with DnnPackager installed.
 
-        1. In VS, Open up the "Package Manager Console" window, and select your project from the projects dropdown.
+	1. In VS, Open up the "Package Manager Console" window, and select your project from the projects dropdown.
 	2. Type: `Install-Module [name of your website]` and hit enter.
 	3. Watch as your module project is built, packaged up as a zip, and then the zip is deployed to your local Dnn website!
 
-For example, if your Dnn website is named "Dnn7" in IIS, then you would run: 
+For example, if your Dnn website is named "Dnn7" in IIS, then you would run:
+ 
 `Install-Module Dnn7`
 
 Note: This will build and install the module for your active build configuration. You can override this by using:
@@ -12,6 +13,7 @@ Note: This will build and install the module for your active build configuration
 `Install-Module [name of your website] [Build Configuration Name]`
 
 e.g if your current active build configuration was debug, but you wanted to install the release build of your module, you could type:
+
 `Install-Module Dnn7 Release`
 
 For debugging, you can automatically attach the debugger! Run:
