@@ -27,7 +27,8 @@ You can deploy your module to a local DotNetNuke website (hosted on your local I
 	2. Type: `Install-Module [name of your website]` and hit enter.
 	3. Watch as your module project is built, packaged up as a zip, and then the zip is deployed to your local Dnn website!
 
-For example, if your Dnn website is named "Dnn7" in IIS, then you would run: 
+For example, if your Dnn website is named "Dnn7" in IIS, then you would run:
+ 
 `Install-Module Dnn7`
 
 Note: This will build and install the module for your active build configuration. You can override this by using:
@@ -35,6 +36,7 @@ Note: This will build and install the module for your active build configuration
 `Install-Module [name of your website] [Build Configuration Name]`
 
 e.g if your current active build configuration was debug, but you wanted to install the release build of your module, you could type:
+
 `Install-Module Dnn7 Release`
 
 For debugging, you can automatically attach the debugger! Run:
@@ -46,7 +48,7 @@ e.g:
 
 That will install your module, and then attach the debugger for you.
 
-Note: To save time in future, you can hit "up" arrow key in Package Console Manager to get the last command you executed to save you having to type if every time. So typically you can just hit "up" and then hit enter key, and you will be debugging your module in no time.
+Note: To save time in future, you can hit "up" arrow key in Package Console Manager to get the last command you executed to save you having to type it every time. So typically you can just hit "up" and then hit enter key, and you will be debugging your module in no time.
 
 ## The `DnnPackageBuilderOverrides.props` file - Customising Installation package Content.
 A file named "DnnPackageBuilderOverrides.props" was added to your project. 
