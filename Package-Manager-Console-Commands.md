@@ -23,7 +23,7 @@ e.g:
 
 That will install your module, and then attach the debugger for you.
 
-Note: To save time in future, you can hit "up" arrow key in Package Console Manager to get the last command you executed to save you having to type if every time. So typically you can just hit "up" and then hit enter key, and you will be debugging your module in no time.
+Note: To save time in future, you can hit "up" arrow key in Package Console Manager to get the last command you executed to save you having to type it every time. So typically you can just hit "up" and then hit enter key, and you will be debugging your module in no time.
 
 ## Sources Packages
 If you would like to deploy the sources version of your install package, you can use an alternative command which works exactly the same as the above except will install the sources zip:
